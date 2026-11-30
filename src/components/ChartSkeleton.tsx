@@ -1,5 +1,3 @@
-import React from 'react'
-
 const ChartSkeleton = () => {
   return (
     <div className="space-y-4">

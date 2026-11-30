@@ -1,15 +1,19 @@
 
 import React from "react";
+import { useNavigate } from "react-router";
 
 interface ErrorFallbackProps {
   onRetry?: () => void;
+  toggleError: () => void;
   btnText?: string;
 }
 
 const ErrorFallback: React.FC<ErrorFallbackProps> = ({
   onRetry,
+  toggleError,
   btnText
 }) => {
+  const navigate = useNavigate()
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-50 px-6">
       <div className="flex flex-col items-center text-center max-w-md">
@@ -42,6 +46,18 @@ const ErrorFallback: React.FC<ErrorFallbackProps> = ({
           An unexpected error occurred while rendering
           this page. Don't worry, you can try again.
         </p>
+
+        <button
+          onClick={() => {
+            toggleError()
+            navigate("/")
+          }}
+          className="mt-8 inline-flex items-center gap-2 rounded-lg
+            bg-blue-600 px-6 py-3 font-medium text-white
+            transition hover:bg-blue-700 active:scale-95"
+        >
+          Return Home
+        </button>
 
         {/* Retry Button */}
         {onRetry && btnText &&

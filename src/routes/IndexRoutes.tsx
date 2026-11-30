@@ -1,0 +1,30 @@
+import { lazy } from 'react'
+import { Route, Routes } from 'react-router'
+
+import BuggyComponent from '../practice/advanced-react/error-boundaries-and-suspense/BuggyComponent'
+
+const Index = lazy(() => import('../pages/Index'))
+const About = lazy(() => import('../pages/About'))
+const FormPage = lazy(() => import('../pages/FormPage'))
+const CheckoutPage = lazy(() => import('../pages/CheckoutPage'))
+const CallbackPage = lazy(() => import('../pages/CallbakPage'))
+const LazyLoadingPage = lazy(() => import('../pages/LazyLoadingPage'))
+const NotFound = lazy(() => import('../pages/NotFound'))
+
+
+const IndexRoutes = () => {
+  return (
+    <Routes>
+       <Route path="/" element={<Index />} />
+              <Route path="/about" element={<About />} />
+              <Route path="/form" element={<FormPage />} />
+              <Route path="/checkout" element={<CheckoutPage />} />
+              <Route path="/callback" element={<CallbackPage />} />
+              <Route path="/lazy-loading" element={<LazyLoadingPage />} />
+              <Route path="/buggy-component" element={<BuggyComponent />} />
+              <Route path="*" element={<NotFound />} />
+    </Routes>
+  )
+}
+
+export default IndexRoutes

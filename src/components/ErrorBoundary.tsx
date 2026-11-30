@@ -29,6 +29,12 @@ class ErrorBoundary extends React.Component<
     };
   }
 
+  toggleError = () => {
+    this.setState({
+      hasError: false
+    })
+  }
+
   componentDidCatch(error: Error, info: React.ErrorInfo) {
     console.error("Error caught by Error Boundary:", error);
     console.error("Component stack:", info.componentStack);
@@ -36,7 +42,7 @@ class ErrorBoundary extends React.Component<
 
   render() {
     if (this.state.hasError) {
-      return <ErrorFallback />
+      return <ErrorFallback toggleError={this.toggleError}/>
     }
 
     return this.props.children;
