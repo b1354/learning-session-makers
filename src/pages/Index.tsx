@@ -135,6 +135,15 @@ const Index = () => {
                     <Link to="/hoc" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
                         Go to HoC Page
                     </Link>
+                    <Link to="/redux" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
+                        Go to Redux Page
+                    </Link>
+                    <Link to="/redux-toolkit" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
+                        Go to Redux Toolkit Page
+                    </Link>
+                    <Link to="/rtk-query" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
+                        Go to RTK Query Page
+                    </Link>
                 </div>
             </section>
 

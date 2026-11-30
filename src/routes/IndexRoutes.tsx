@@ -9,6 +9,9 @@ const FormPage = lazy(() => import('../pages/FormPage'))
 const CheckoutPage = lazy(() => import('../pages/CheckoutPage'))
 const CallbackPage = lazy(() => import('../pages/CallbakPage'))
 const LazyLoadingPage = lazy(() => import('../pages/LazyLoadingPage'))
+const ReduxClassicPage = lazy(() => import('../pages/ReduxClassicPage'))
+const ReduxToolkitPage = lazy(() => import('../pages/ReduxToolkitPage'))
+const RtkQueryPage = lazy(() => import('../pages/RtkQueryPage'))
 const NotFound = lazy(() => import('../pages/NotFound'))
 
 
@@ -22,6 +25,9 @@ const IndexRoutes = () => {
               <Route path="/callback" element={<CallbackPage />} />
               <Route path="/lazy-loading" element={<LazyLoadingPage />} />
               <Route path="/buggy-component" element={<BuggyComponent />} />
+              <Route path="/redux" element={<ReduxClassicPage />} />
+              <Route path="/redux-toolkit" element={<ReduxToolkitPage />} />
+              <Route path="/rtk-query" element={<RtkQueryPage />} />
               <Route path="*" element={<NotFound />} />
     </Routes>
   )

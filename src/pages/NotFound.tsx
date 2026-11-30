@@ -1,25 +1,23 @@
-import React from 'react'
-import { Link } from 'react-router'
+import { Button } from '../components/ui/Button';
+import { Card } from '../components/ui/Card';
 
-const NotFound: React.FC = () => {
+export function NotFound() {
   return (
-    <div className="min-h-screen bg-gray-50 text-gray-900 p-8">
-      <div className="max-w-lg mx-auto text-center">
-        <div className="bg-white rounded-xl border border-gray-200 p-8 shadow-lg">
-          <div className="text-6xl font-bold text-red-500 mb-4">404</div>
-          <h1 className="text-3xl font-bold text-gray-900 mb-4">Page Not Found</h1>
-          <p className="text-gray-600 text-lg mb-6">
-            The page you're looking for doesn't exist or has been moved.
-          </p>
-          <div>
-            <Link to="/" className="bg-blue-600 text-white px-6 py-3 rounded-lg font-medium hover:bg-blue-700 transition-colors">
-              Go Home
-            </Link>
-          </div>
+    <div className="min-h-screen bg-surface-50 text-surface-900 flex items-center justify-center p-4">
+      <Card variant="elevated" padding="xl" className="w-full max-w-md text-center animate-fade-in">
+        <div className="mx-auto mb-6 h-20 w-20 rounded-2xl bg-brand-100 flex items-center justify-center">
+          <span className="text-4xl font-bold text-brand-600">404</span>
         </div>
-      </div>
+        <h1 className="text-heading-xl text-surface-900 mb-3">Halaman Tidak Ditemukan</h1>
+        <p className="text-body-lg text-surface-600 mb-8">
+          Maaf, halaman yang Anda cari tidak ada atau telah dipindahkan.
+        </p>
+        <Button variant="primary" fullWidth onClick={() => window.location.href = '/'}>
+          Kembali ke Beranda
+        </Button>
+      </Card>
     </div>
-  )
+  );
 }
 
-export default NotFound
+export default NotFound;
