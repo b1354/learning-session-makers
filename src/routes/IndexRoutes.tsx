@@ -2,6 +2,7 @@ import { lazy } from 'react'
 import { Route, Routes } from 'react-router'
 
 import BuggyComponent from '../practice/advanced-react/error-boundaries-and-suspense/BuggyComponent'
+import ProductListPage from '../pages/ProductListPage'
 
 const Index = lazy(() => import('../pages/Index'))
 const About = lazy(() => import('../pages/About'))
@@ -28,6 +29,7 @@ const IndexRoutes = () => {
               <Route path="/redux" element={<ReduxClassicPage />} />
               <Route path="/redux-toolkit" element={<ReduxToolkitPage />} />
               <Route path="/rtk-query" element={<RtkQueryPage />} />
+              <Route path='/products' element={<ProductListPage />} />
               <Route path="*" element={<NotFound />} />
     </Routes>
   )
