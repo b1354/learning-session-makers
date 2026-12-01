@@ -21,9 +21,7 @@ class ErrorBoundary extends React.Component<
     };
   }
 
-  static getDerivedStateFromError(
-    error: Error
-  ): ErrorBoundaryState {
+  static getDerivedStateFromError(): ErrorBoundaryState {
     return {
       hasError: true,
     };
@@ -42,7 +40,7 @@ class ErrorBoundary extends React.Component<
 
   render() {
     if (this.state.hasError) {
-      return <ErrorFallback toggleError={this.toggleError}/>
+      return <ErrorFallback toggleError={this.toggleError} />
     }
 
     return this.props.children;
