@@ -150,6 +150,12 @@ const Index = () => {
                     <Link to="/products" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
                         Go to Hooks Page
                     </Link>
+                    <Link to="/react-query" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
+                        Go to React Query Page
+                    </Link>
+                    <Link to="/swr" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
+                        Go to SWR Page
+                    </Link>
                 </div>
             </section>
 
