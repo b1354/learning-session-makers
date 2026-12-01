@@ -15,12 +15,10 @@ export interface CartState {
   items: CartItem[]
 }
 
-// State awal cart masih kosong.
 export const initialState: CartState = {
   items: [],
 }
 
-// Ini daftar action yang boleh masuk ke reducer.
 type CartAction =
   | { type: typeof ADD_TO_CART; payload: Product }
   | { type: typeof INCREASE_QUANTITY; payload: number }
@@ -28,8 +26,7 @@ type CartAction =
   | { type: typeof REMOVE_FROM_CART; payload: number }
   | { type: typeof CLEAR_CART }
 
-// Reducer itu function murni: (state lama, action) => state baru.
-// Jangan ubah state langsung, kita selalu bikin object baru.
+
 export const cartReducer = (
   state: CartState = initialState,
   action: CartAction
@@ -39,7 +36,6 @@ export const cartReducer = (
       const product = action.payload
       const existingItem = state.items.find((item) => item.id === product.id)
 
-      // Kalau produknya sudah ada, cukup tambah quantity-nya.
       if (existingItem) {
         return {
           ...state,
@@ -51,7 +47,6 @@ export const cartReducer = (
         }
       }
 
-      // Kalau belum ada, masukkan produk baru dengan quantity 1.
       return {
         ...state,
         items: [...state.items, { ...product, quantity: 1 }],
@@ -77,7 +72,6 @@ export const cartReducer = (
               ? { ...item, quantity: item.quantity - 1 }
               : item
           )
-          // Kalau quantity jadi 0, produknya kita hapus dari cart.
           .filter((item) => item.quantity > 0),
       }
 

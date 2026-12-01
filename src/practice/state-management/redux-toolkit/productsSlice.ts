@@ -14,8 +14,6 @@ const initialState: ProductsState = {
   error: '',
 }
 
-// createAsyncThunk dipakai untuk kerja async (misalnya fetch API).
-// Dia otomatis bikin 3 action: pending, fulfilled, dan rejected.
 export const fetchProducts = createAsyncThunk(
   'products/fetchProducts',
   async () => {
@@ -32,8 +30,6 @@ const productsSlice = createSlice({
   name: 'products',
   initialState,
   reducers: {},
-  // extraReducers dipakai untuk menangani action dari luar slice ini,
-  // contohnya action pending/fulfilled/rejected dari createAsyncThunk.
   extraReducers: (builder) => {
     builder
       .addCase(fetchProducts.pending, (state) => {

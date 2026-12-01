@@ -7,6 +7,7 @@ import ProductListPage from '../pages/ProductListPage'
 const Index = lazy(() => import('../pages/Index'))
 const About = lazy(() => import('../pages/About'))
 const FormPage = lazy(() => import('../pages/FormPage'))
+const LoginPage = lazy(() => import('../pages/LoginPage'))
 const CheckoutPage = lazy(() => import('../pages/CheckoutPage'))
 const CallbackPage = lazy(() => import('../pages/CallbakPage'))
 const LazyLoadingPage = lazy(() => import('../pages/LazyLoadingPage'))
@@ -22,6 +23,7 @@ const IndexRoutes = () => {
        <Route path="/" element={<Index />} />
               <Route path="/about" element={<About />} />
               <Route path="/form" element={<FormPage />} />
+              <Route path="/login" element={<LoginPage />} />
               <Route path="/checkout" element={<CheckoutPage />} />
               <Route path="/callback" element={<CallbackPage />} />
               <Route path="/lazy-loading" element={<LazyLoadingPage />} />

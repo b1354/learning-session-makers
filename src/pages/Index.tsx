@@ -120,6 +120,9 @@ const Index = () => {
                     <Link to="/form" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
                         Go to Form Page
                     </Link>
+                    <Link to="/login" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
+                        Go to Login Page
+                    </Link>
                     <Link to="/about" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
                         Go to About Page
                     </Link>
@@ -143,6 +146,9 @@ const Index = () => {
                     </Link>
                     <Link to="/rtk-query" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
                         Go to RTK Query Page
+                    </Link>
+                    <Link to="/products" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
+                        Go to Hooks Page
                     </Link>
                 </div>
             </section>

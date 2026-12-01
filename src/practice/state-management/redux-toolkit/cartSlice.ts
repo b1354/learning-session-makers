@@ -14,10 +14,6 @@ const initialState: CartState = {
   items: [],
 }
 
-// Dengan createSlice, kita tidak perlu nulis action type dan action creator
-// secara manual. Redux Toolkit yang bikinin semuanya.
-// Reducer di dalam createSlice boleh "mengubah" state langsung (pakai push, dll)
-// karena di belakang layar RTK pakai library Immer.
 const cartSlice = createSlice({
   name: 'cart',
   initialState,
@@ -62,7 +58,6 @@ const cartSlice = createSlice({
   },
 })
 
-// Action creator-nya otomatis dibuat dari nama reducer di atas.
 export const {
   addToCart,
   increaseQuantity,
