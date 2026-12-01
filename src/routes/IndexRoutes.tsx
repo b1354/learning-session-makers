@@ -16,6 +16,7 @@ const ReduxToolkitPage = lazy(() => import('../pages/ReduxToolkitPage'))
 const RtkQueryPage = lazy(() => import('../pages/RtkQueryPage'))
 const ReactQueryPage = lazy(() => import('../pages/ReactQueryPage'))
 const SwrPage = lazy(() => import('../pages/SwrPage'))
+const ZustandPage = lazy(() => import('../pages/ZustandPage'))
 const NotFound = lazy(() => import('../pages/NotFound'))
 
 
@@ -36,6 +37,7 @@ const IndexRoutes = () => {
       <Route path='/products' element={<ProductListPage />} />
       <Route path='/react-query' element={<ReactQueryPage />} />
       <Route path='/swr' element={<SwrPage />} />
+      <Route path='/zustand' element={<ZustandPage />} />
       <Route path="*" element={<NotFound />} />
     </Routes>
   )

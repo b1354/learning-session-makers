@@ -156,6 +156,9 @@ const Index = () => {
                     <Link to="/swr" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
                         Go to SWR Page
                     </Link>
+                    <Link to="/zustand" className="text-blue-500 underline font-medium text-sm px-3 py-1 hover:bg-blue-50 rounded">
+                        Go to Zustand Page
+                    </Link>
                 </div>
             </section>
 
