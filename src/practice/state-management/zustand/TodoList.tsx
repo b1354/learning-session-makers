@@ -2,8 +2,6 @@ import TodoItem from './TodoItem'
 import { filterTodos, useTodoStore } from './useTodoStore'
 
 const TodoList = () => {
-  // Ambil dua potong state. Zustand hanya me-render ulang komponen ini
-  // kalau salah satu nilainya benar-benar berubah.
   const todos = useTodoStore((state) => state.todos)
   const filter = useTodoStore((state) => state.filter)
 

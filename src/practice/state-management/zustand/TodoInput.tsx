@@ -4,10 +4,6 @@ import { Button } from '../../../components/ui/Button'
 import { Input } from '../../../components/ui/Input'
 import { useTodoStore } from './useTodoStore'
 
-/**
- * Komponen input. Perhatikan: tidak ada props `onAdd` dan tidak ada state
- * todo di sini. Komponen ini langsung memanggil action dari store.
- */
 const TodoInput = () => {
   const [text, setText] = useState('')
   const addTodo = useTodoStore((state) => state.addTodo)

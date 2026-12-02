@@ -1,7 +1,6 @@
 import { configureStore } from '@reduxjs/toolkit'
 import { productsApi } from './productsApi'
-// Cart-nya kita pakai slice yang sama dari contoh redux-toolkit,
-// biar gak nulis ulang logic cart yang sama.
+// Cart pakai slice yang sama dari contoh redux-toolkit,
 import cartReducer from '../redux-toolkit/cartSlice'
 
 // RTK Query butuh dua hal di store:

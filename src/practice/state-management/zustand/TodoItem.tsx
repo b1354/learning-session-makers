@@ -4,10 +4,6 @@ interface TodoItemProps {
   todo: Todo
 }
 
-/**
- * Setiap item mengambil action sendiri dari store.
- * Tidak ada callback yang dioper dari parent.
- */
 const TodoItem = ({ todo }: TodoItemProps) => {
   const toggleTodo = useTodoStore((state) => state.toggleTodo)
   const deleteTodo = useTodoStore((state) => state.deleteTodo)
